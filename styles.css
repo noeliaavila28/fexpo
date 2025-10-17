@@ -1,0 +1,98 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Menú de navegación */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #003366;
+    padding: 10px 20px;
+}
+
+nav img {
+    width: 30px;
+    margin-right: 8px;
+    border-radius: 4px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffcc00;
+}
+
+/* Header y títulos */
+.header {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.titulo-principal {
+    font-size: 28px;
+    font-weight: bold;
+    color: #003366;
+    margin-bottom: 5px;
+}
+
+.subtitulo {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+/* Escudo */
+.escudo img {
+    margin: 20px 0;
+    border-radius: 10px;
+    border: 2px solid #003366;
+}
+
+/* Contenido principal */
+.contenido {
+    background-color: #e0e7ff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 600px;
+    margin: 0 auto 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.contenido strong {
+    color: #003366;
+}
+
+/* Fecha */
+.fecha {
+    text-align: center;
+    margin-bottom: 20px;
+    font-style: italic;
+    color: #555;
+}
+
+/* Iframe */
+iframe {
+    display: block;
+    margin: 0 auto 50px;
+    border: 2px solid #003366;
+    border-radius: 10px;
+}

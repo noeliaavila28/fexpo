@@ -1,0 +1,122 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to bottom, #d17daa, #e07daa);
+            color: #333;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        header {
+            background: linear-gradient(to right, #ab19ef, #e33bca);
+            padding: 20px;
+            color: #fff;
+            position: relative;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin: 15px 0;
+            text-shadow: 1px 1px 2px #000;
+        }
+
+        header .logo {
+            height: 250px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        .marquee {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            box-sizing: border-box;
+            animation: marquee 12s linear infinite;
+            font-size: 1.5rem;
+            color: #fff;
+            background-color: rgba(0,0,0,0.6);
+            padding: 8px 0;
+            font-weight: bold;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+
+        .introduccion, .stand {
+            background: rgba(255, 230, 240, 0.85);
+            margin: 20px auto;
+            padding: 25px;
+            border-radius: 15px;
+            max-width: 900px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+        }
+
+        .imagenes-stand {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+
+        .imagenes-stand img {
+            height: 150px;
+            border-radius: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .imagenes-stand img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+        }
+
+        .video-stand {
+            width: 80%;
+            max-width: 150px;
+            border-radius: 15px;
+            margin-top: 20px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+        }
+
+        .stand h2 {
+            font-size: 2rem;
+            color: #ab19ef;
+            margin-bottom: 5px;
+        }
+
+        .stand h3 {
+            font-size: 1.5rem;
+            color: #e33bca;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background-color: #ab19ef;
+            color: #fff;
+            padding: 20px;
+            font-size: 1rem;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .imagenes-stand {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            header .logo {
+                height: 200px;
+            }
+
+            .marquee {
+                font-size: 1.2rem;
+            }
+        }
